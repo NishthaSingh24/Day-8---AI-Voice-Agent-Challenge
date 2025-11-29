@@ -1,4 +1,4 @@
-# �️‍♂️ Noir Detective Voice Agent - AI-Powered Mystery
+# Day 8 : Noir Detective Voice Agent - AI-Powered Mystery
 
 An immersive voice-powered Detective Mystery game featuring real-time AI responses, natural conversation flow, and a moody Noir UI. Built with LiveKit Agents and Murf.ai's ultra-fast voice synthesis.
 
