@@ -1,0 +1,21 @@
+{
+  "items": [
+    { "id": "apple", "name": "Apple", "price": 0.5, "category": "Fruits" },
+    { "id": "banana", "name": "Banana", "price": 0.3, "category": "Fruits" },
+    { "id": "milk", "name": "Milk", "price": 2.5, "category": "Dairy" },
+    { "id": "bread", "name": "Bread", "price": 2.0, "category": "Bakery" },
+    { "id": "eggs", "name": "Eggs (Dozen)", "price": 3.0, "category": "Dairy" },
+    { "id": "chicken", "name": "Chicken Breast", "price": 5.0, "category": "Meat" },
+    { "id": "rice", "name": "Rice (1kg)", "price": 1.5, "category": "Grains" },
+    { "id": "pasta", "name": "Pasta", "price": 1.2, "category": "Grains" },
+    { "id": "tomato_sauce", "name": "Tomato Sauce", "price": 1.8, "category": "Pantry" },
+    { "id": "cheese", "name": "Cheddar Cheese", "price": 4.0, "category": "Dairy" },
+    { "id": "lettuce", "name": "Lettuce", "price": 1.0, "category": "Vegetables" },
+    { "id": "tomato", "name": "Tomato", "price": 0.8, "category": "Vegetables" }
+  ],
+  "recipes": {
+    "pasta_dinner": ["pasta", "tomato_sauce", "cheese"],
+    "salad": ["lettuce", "tomato", "cucumber"],
+    "breakfast": ["eggs", "bread", "milk", "banana"]
+  }
+}
